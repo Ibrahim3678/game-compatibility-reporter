@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Game Compatibility Reporter for Linux – Download &amp; Setup</title>
+<meta name="description" content="Troubleshoot Linux game crashes with 15 local checks and export a Markdown or JSON report. Download Game Compatibility Reporter for Ubuntu, Debian, Fedora or Arch.">
+<link rel="canonical" href="https://ibrahim3678.github.io/game-compatibility-reporter/">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<meta name="theme-color" content="#101e3b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Game Compatibility Reporter for Linux">
+<meta property="og:description" content="Run 15 local checks, review a game log and export a support report. Free and open source for Linux.">
+<meta property="og:url" content="https://ibrahim3678.github.io/game-compatibility-reporter/">
+<meta property="og:image" content="https://ibrahim3678.github.io/game-compatibility-reporter/overview.png">
+<meta property="og:image:alt" content="Game Compatibility Reporter showing the system overview and five groups of Linux diagnostic checks">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"SoftwareApplication",
+ "name":"Game Compatibility Reporter for Linux",
+ "alternateName":["game-compatibility-reporter","Game Compatibility Reporter"],
+ "description":"A free Linux desktop app for collecting and reviewing game troubleshooting reports.",
+ "applicationCategory":"UtilitiesApplication",
+ "operatingSystem":"Linux",
+ "softwareVersion":"0.1.2",
+ "processorRequirements":"x86-64",
+ "url":"https://ibrahim3678.github.io/game-compatibility-reporter/",
+ "downloadUrl":"https://github.com/Ibrahim3678/game-compatibility-reporter/releases/tag/v0.1.2",
+ "screenshot":"https://ibrahim3678.github.io/game-compatibility-reporter/overview.png",
+ "license":"https://github.com/Ibrahim3678/game-compatibility-reporter/blob/main/LICENSE",
+ "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}
+}
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142446;background:#f6f8fe;font:16px/1.6 system-ui,sans-serif}
+a{color:#2448ba;text-underline-offset:4px}a:hover{text-decoration-thickness:2px}a:focus-visible{outline:3px solid #f29128;outline-offset:5px}
+.wrap{width:min(1190px,90%);margin:auto}
+header,.hero{background:#101e3b;color:white}
+nav,.brand,.links,.actions,.foot{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+nav,.foot{justify-content:space-between;padding:21px 0}nav{border-bottom:1px solid #ffffff26;font-size:15px}
+.brand{gap:10px;font-weight:730;letter-spacing:-.3px;font-size:17px}nav a,.actions a{color:white;text-decoration:none}nav a:hover,.actions a:hover{text-decoration:underline}
+.hero{background:radial-gradient(ellipse at 82% 48%,#274688,transparent 57%),#101e3b}
+.intro{display:grid;grid-template-columns: 0.92fr 1.17fr;align-items:center;gap:5%;padding:clamp(62px,7vw,108px) 0}
+.eyebrow{display:flex;align-items:center;gap:10px;color:#77edd6;font:600 13px/1.5 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}
+.pulse{width:29px;height:18px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(40px,4.6vw,66px);line-height:1.06;letter-spacing:-.052em;margin:20px 0}h1 span{color:#75eed5}
+.intro p{font-size:18px;max-width:46ch;color:#d0dcf5}.actions{margin-top:31px;font-weight:650;font-size:15px}
+.actions .cta{background:#79efd6;color:#102340;padding:13px 21px;border-radius:9px;display:inline-flex;align-items:center;gap:14px}.cta:hover{background:#a4ffea}
+.preview{width:100%;height:auto;display:block;border-radius:12px;box-shadow:0 30px 65px #030d244d,0 0 0 1px #ffffff40}
+section.wrap{padding:58px 0}h2{font-size:clamp(29px,3vw,40px);letter-spacing:-.04em;line-height:1.2;margin-bottom:12px}
+p,li{color:#475876}.options{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0 19px}
+.options a{background:white;border:1px solid #d6e0f3;border-radius:12px;padding:21px;text-decoration:none;box-shadow:0 3px 8px #13255404}
+.options strong{display:block;color:#13264a;font-size:18px}.options small{display:block;color:#526283;font-size:14px;margin:1px 0 18px}
+.options a:hover{border-color:#3656d8;background:#f1f5ff}.dl{font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:space-between;gap:4px}.dl:after{content:"↓";font-size:21px}
+.note,footer{font-size:14px}.learn{background:#fff;border-block:1px solid #dfe6f5}.steps{display:grid;grid-template-columns:1fr 1.38fr;gap:6%;padding:60px 0}
+ol{list-style:none;margin:0;padding:0;counter-reset:step}li{position:relative;padding-left:52px;counter-increment:step}li+li{margin-top:26px}
+li:before{content:counter(step);position:absolute;left:0;top:1px;border-radius:50%;background:#eaf0ff;color:#2448ba;text-align:center;font-weight:700;width:34px;line-height:34px}
+h3{font-size:18px;color:#142446;margin-bottom:3px}details{border-bottom:1px solid #d6dff3;padding:16px 0}summary{font-weight:650;cursor:pointer}details p{padding-top:10px;max-width:78ch}
+footer{background:#101e3b;color:#e0eafa}footer a{color:#b2eadd}.foot{padding:28px 0}
+@media(max-width:980px){.options{grid-template-columns:1fr 1fr}.intro{grid-template-columns:1fr;gap:42px}.intro p{max-width:58ch}.preview{max-width:720px}.steps{grid-template-columns:1fr;gap:28px}}
+@media(max-width:600px){nav,.links,.foot{gap:14px}.brand{font-size:15px}.intro{padding:42px 0}.intro p{font-size:16px}.options{grid-template-columns:1fr;gap:10px}.options a{padding:16px 18px}.options small{margin:0 0 4px}.actions{gap:17px;flex-wrap:wrap}section.wrap,.steps{padding:38px 0}.eyebrow{font-size:12px}h1{font-size:clamp(32px,9vw,43px)}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main"><a class="brand" href="./"><img src="icon.svg" width="38" height="38" alt="">Game Compatibility Reporter</a><div class="links"><a href="#download">Downloads</a><a href="#usage">How to use</a><a href="https://github.com/Ibrahim3678/game-compatibility-reporter">GitHub ↗</a></div></nav></header>
+<main>
+<div class="hero"><div class="wrap intro"><div>
+<div class="eyebrow"><svg class="pulse" viewBox="0 0 30 18" aria-hidden="true"><path d="M0 9h8l4 7 6-14 4 7h8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg> Linux desktop · v0.1.2</div>
+<h1>Game Compatibility Reporter <span>for Linux</span></h1>
+<p>Game crashes, black screens or missing audio? Run 15 read-only checks and turn your system details and a game log into a report you can share with support.</p>
+<div class="actions"><a href="#download" class="cta">Download for Linux <span aria-hidden="true">↓</span></a><a href="#usage">How it works →</a></div>
+</div><img class="preview" src="overview.png" width="1060" height="700" alt="System overview with checks for the operating system, processor and memory, graphics and audio, gaming runtimes and storage"></div></div>
+<section class="wrap" id="download">
+<h2>Choose your Linux installer</h2>
+<p>Download one package for your x86-64 desktop. The portable build requires GTK 3.24 and glibc 2.34 or newer.</p>
+<div class="options">
+<a href="https://github.com/Ibrahim3678/game-compatibility-reporter/releases/download/v0.1.2/game-compatibility-reporter_0.1.2-1_amd64.deb"><strong>Ubuntu &amp; Debian</strong><small>Install with APT</small><span class="dl">Download .deb</span></a>
+<a href="https://github.com/Ibrahim3678/game-compatibility-reporter/releases/download/v0.1.2/game-compatibility-reporter-0.1.2-1.x86_64.rpm"><strong>Fedora</strong><small>Install with DNF</small><span class="dl">Download .rpm</span></a>
+<a href="https://github.com/Ibrahim3678/game-compatibility-reporter/releases/download/v0.1.2/game-compatibility-reporter-0.1.2-1-x86_64.pkg.tar.zst"><strong>Arch Linux</strong><small>Install with Pacman</small><span class="dl">Download .pkg.tar.zst</span></a>
+<a href="https://github.com/Ibrahim3678/game-compatibility-reporter/releases/download/v0.1.2/Game-Compatibility-Reporter-0.1.2-x86_64.run"><strong>Per-user setup</strong><small>Graphical installer without root</small><span class="dl">Download .run</span></a>
+</div>
+<p class="note">Packages are unsigned. See the <a href="https://github.com/Ibrahim3678/game-compatibility-reporter/blob/main/INSTALL.md">installation and removal guide</a> for commands or check the <a href="https://github.com/Ibrahim3678/game-compatibility-reporter/releases/tag/v0.1.2">release notes and SHA256 checksums</a>.</p>
+</section>
+<div class="learn" id="usage"><div class="wrap steps">
+<div><h2>Make your first report</h2><p>Open Game Compatibility Reporter from your application menu. Choose <b>Load demo data</b> to try a fictional example, or start with your own computer.</p><br><a href="https://github.com/Ibrahim3678/game-compatibility-reporter/blob/main/USAGE.md">Read the usage guide →</a></div>
+<ol>
+<li><h3>Collect system info</h3>Expand each group to see the results, including graphics driver details and checks for Steam and Proton in common locations.</li>
+<li><h3>Describe the problem</h3>Add the game title and explain how to reproduce the issue. If you have a log, preview an excerpt and confirm whether to include it.</li>
+<li><h3>Review and export</h3>Check for private details the filters may have missed. Copy Markdown into a support ticket or save a JSON file for other tools.</li>
+</ol></div></div>
+<section class="wrap">
+<h2>Common questions</h2>
+<details><summary>Can it tell me whether a game will run on Linux?</summary><p>Game Compatibility Reporter documents problems you encounter. It checks your system and available runtimes. It does not rate games, predict performance or guarantee compatibility.</p></details>
+<details><summary>Does the app send my report anywhere?</summary><p>Diagnostics and export run locally. You choose what to share. If you capture output from an executable, that program runs with your permissions and may use the network. Only launch software you trust.</p></details>
+<details><summary>Is it free and open source?</summary><p>Yes. The original code and artwork are released under the MIT license. You can <a href="https://github.com/Ibrahim3678/game-compatibility-reporter/blob/main/BUILDING.md">build the app from source</a>. Dependencies retain their own licenses.</p></details>
+</section></main>
+<footer><div class="wrap foot"><span>© 2026 Ibrahim3678 and contributors</span><div class="links"><a href="https://github.com/Ibrahim3678/game-compatibility-reporter">Source code</a><a href="https://github.com/Ibrahim3678/game-compatibility-reporter/blob/main/LICENSE">MIT license</a><a href="https://github.com/Ibrahim3678/game-compatibility-reporter/blob/main/THIRD_PARTY_NOTICES.txt">Third-party notices</a><a href="sitemap.xml">Sitemap</a></div></div></footer>
+</body></html>

@@ -1,0 +1,56 @@
+.reporter, .reporter viewport { background:#f4f6fb; color:#172540; }
+.reporter { font-family: "Inter", "Cantarell", sans-serif; font-size: 14px; }
+.reporter label { color:inherit; }
+.reporter button {
+  background-image:none; background-color:white; color:#263654; font-weight:600;
+  border:1px solid #d8deea; border-radius:9px; box-shadow:none; text-shadow:none;
+  padding:9px 14px; min-height:20px; transition:background-color 120ms;
+}
+.reporter button:hover { background-color:#e9eef9; }
+.reporter button:active { background-color:#dae3f5; }
+.reporter button:disabled { opacity:0.55; }
+.reporter button:focus, .reporter checkbutton:focus { outline:2px solid #429cef; outline-offset:-2px; }
+.reporter button.primary { background:#3456d9; color:white; border-color:transparent; }
+.reporter button.primary:hover { background:#2444be; }
+.reporter button.flat { background:transparent; border-color:transparent; color:#3757c6; padding:7px 9px; }
+.reporter button.flat:hover { background:#e6ecfa; }
+.sidebar { background:#111d38; color:white; }
+.brand { font-size:17px; font-weight:800; color:#fff; }
+.kicker { font-size:11px; letter-spacing:1.4px; font-weight:800; color:#71809b; }
+.sidebar .kicker { color:#93a5c7; padding-left:12px; }
+.sidebar button { background:transparent; color:#c5d2eb; border:0; padding:13px 12px; font-weight:500; }
+.sidebar button:hover { background:#213154; color:white; }
+.sidebar button.selected { background:#28406c; color:#ffffff; font-weight:bold; }
+.sidebar button.selected .glyph { color:#74ebcc; }
+.sidebar .fine { color:#a0b2d4; font-size:12px; }
+.sidebar .rule { background:#2b3a58; }
+.title { font-size:27px; font-weight:800; letter-spacing:-0.5px; }
+.heading { font-size:17px; font-weight:bold; }
+.strong { font-weight:bold; }
+.muted { color:#52617c; }
+.fine { font-size:13px; color:#586985; }
+.badge { font-size:12px; font-weight:700; padding:4px 10px; border-radius:14px; color:#53617b; background:#edf1f7; }
+.good { color:#08644f; background:#d9f6ec; }
+.warn { color:#875205; background:#fff0d3; }
+.bad { color:#a62d40; background:#ffe4e7; }
+.hero { background-image:linear-gradient(110deg,#1e356c,#2e4ea7); border-radius:15px; color:white; }
+.hero .heading { font-size:21px; }
+.hero .fine { color:#dce7ff; font-size:14px; }
+.hero button { background:#76eed0; color:#083835; border:none; }
+.hero button:hover { background:#a0ffe5; }
+.card { background:#fff; border:1px solid #dce2ee; border-radius:13px; }
+.reporter button.row { background:transparent; border:none; padding:12px 16px; font-weight:normal; }
+.reporter button.row:hover { background:#f1f6ff; }
+.tile { color:#395bca; background:#ebefff; border-radius:10px; padding:0; }
+.detail { background:#f8faff; border-top:1px solid #e6ebf4; padding:12px 18px; }
+.rule { background:#e6ebf4; min-height:1px; }
+.reporter entry, .reporter textview, .reporter textview text {
+  color:#172540; background:#fbfcff; caret-color:#214bd0; }
+.reporter entry,.editor { border:1px solid #cfd8e9; border-radius:8px; box-shadow:none; padding:6px 9px; background:#fbfcff; }
+.reporter entry:focus { border-color:#4267e2; }
+.reporter textview text selection, .reporter entry selection { background:#3456d9; color:white; }
+.reporter textview.monospace { font-size:13px; font-family:monospace; }
+.reporter progressbar trough { min-height:5px; background:rgba(255,255,255,0.2); border:none; }
+.reporter progressbar progress { min-height:5px; background:#76eed0; border:none; }
+.reporter checkbutton { color:#243654; font-size:13px; }
+.reporter .notice { background:#e5edff; color:#284ba2; border-radius:9px; padding:10px; }

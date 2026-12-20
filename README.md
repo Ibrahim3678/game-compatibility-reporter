@@ -1,12 +1,14 @@
-# Game Compatibility Reporter
+# Game Compatibility Reporter for Linux
 
-Turn a Linux game crash, black screen, audio glitch or performance problem into a report you can attach to a support request. Review every field, remove personal details and export **Markdown** for an issue or **JSON** for tools.
+Game Compatibility Reporter is a free, open-source Linux desktop app for troubleshooting game crashes, black screens, audio glitches and performance problems. Run 15 read-only checks, review your system details and share a **Markdown** or **JSON** report with a support team.
 
-**[Download the latest release](https://github.com/Ibrahim3678/game-compatibility-reporter/releases/latest)** · [Installation](INSTALL.md) · [Usage](USAGE.md) · [Build and test](BUILDING.md)
+The app checks graphics and audio devices, looks for Steam and Proton in common locations, and lets you include a log excerpt. It helps document a problem you encountered. It does not predict whether a game will run.
+
+[Project website](https://ibrahim3678.github.io/game-compatibility-reporter/) · **[Download the latest release](https://github.com/Ibrahim3678/game-compatibility-reporter/releases/latest)** · [Installation](INSTALL.md) · [Usage](USAGE.md) · [Build and test](BUILDING.md)
 
 ![Game Compatibility Reporter showing the five groups of diagnostic checks](docs/overview.png)
 
-## Choose an installer
+## Download Game Compatibility Reporter for Linux
 
 | Linux desktop | Download | Installation |
 | --- | --- | --- |

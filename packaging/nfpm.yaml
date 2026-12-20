@@ -1,0 +1,73 @@
+name: game-compatibility-reporter
+platform: linux
+arch: amd64
+version: "${VERSION}"
+release: "1"
+section: utils
+priority: optional
+license: MIT
+homepage: "https://github.com/Ibrahim3678/game-compatibility-reporter"
+maintainer: "Ibrahim3678 <Ibrahim3678@users.noreply.github.com>"
+description: |
+  Create offline troubleshooting reports for Linux games.
+  Review system checks, redact private details and export Markdown or JSON.
+overrides:
+  deb:
+    depends:
+      - libc6 (>= 2.34)
+      - libgcc-s1
+      - libgtk-3-0 (>= 3.24) | libgtk-3-0t64 (>= 3.24)
+      - hicolor-icon-theme
+    recommends:
+      - pciutils
+  rpm:
+    depends:
+      - glibc >= 2.34
+      - libgcc
+      - gtk3 >= 3.24
+      - hicolor-icon-theme
+    recommends:
+      - pciutils
+contents:
+  - src: bin/game-compatibility-reporter
+    dst: /usr/bin/game-compatibility-reporter
+    file_info:
+      mode: 0755
+  - src: packaging/game-compatibility-reporter.desktop
+    dst: /usr/share/applications/game-compatibility-reporter.desktop
+  - src: packaging/game-compatibility-reporter.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/game-compatibility-reporter.svg
+  - src: README.md
+    dst: /usr/share/doc/game-compatibility-reporter/README.md
+  - src: docs/overview.png
+    dst: /usr/share/doc/game-compatibility-reporter/docs/overview.png
+  - src: packaging/icons/16.png
+    dst: /usr/share/icons/hicolor/16x16/apps/game-compatibility-reporter.png
+  - src: packaging/icons/22.png
+    dst: /usr/share/icons/hicolor/22x22/apps/game-compatibility-reporter.png
+  - src: packaging/icons/24.png
+    dst: /usr/share/icons/hicolor/24x24/apps/game-compatibility-reporter.png
+  - src: packaging/icons/32.png
+    dst: /usr/share/icons/hicolor/32x32/apps/game-compatibility-reporter.png
+  - src: packaging/icons/48.png
+    dst: /usr/share/icons/hicolor/48x48/apps/game-compatibility-reporter.png
+  - src: packaging/icons/64.png
+    dst: /usr/share/icons/hicolor/64x64/apps/game-compatibility-reporter.png
+  - src: packaging/icons/96.png
+    dst: /usr/share/icons/hicolor/96x96/apps/game-compatibility-reporter.png
+  - src: packaging/icons/128.png
+    dst: /usr/share/icons/hicolor/128x128/apps/game-compatibility-reporter.png
+  - src: packaging/icons/256.png
+    dst: /usr/share/icons/hicolor/256x256/apps/game-compatibility-reporter.png
+  - src: packaging/icons/512.png
+    dst: /usr/share/icons/hicolor/512x512/apps/game-compatibility-reporter.png
+  - src: LICENSE
+    dst: /usr/share/doc/game-compatibility-reporter/LICENSE
+  - src: THIRD_PARTY_NOTICES.txt
+    dst: /usr/share/doc/game-compatibility-reporter/THIRD_PARTY_NOTICES.txt
+  - src: INSTALL.md
+    dst: /usr/share/doc/game-compatibility-reporter/INSTALL.md
+  - src: USAGE.md
+    dst: /usr/share/doc/game-compatibility-reporter/USAGE.md
+  - src: BUILDING.md
+    dst: /usr/share/doc/game-compatibility-reporter/BUILDING.md

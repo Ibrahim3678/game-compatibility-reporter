@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Game Compatibility Reporter
+GenericName=Game troubleshooting reports
+Comment=Collect Linux gaming diagnostics, review sensitive details and export a report
+Exec=game-compatibility-reporter
+Icon=game-compatibility-reporter
+Terminal=false
+StartupNotify=true
+StartupWMClass=game-compatibility-reporter
+Categories=Utility;
+Keywords=game;gaming;compatibility;report;diagnostics;crash;Steam;Proton;Linux;

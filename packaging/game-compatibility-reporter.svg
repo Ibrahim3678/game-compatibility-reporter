@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Game Compatibility Reporter</title>
+  <defs>
+    <linearGradient id="base" x1="0" x2=".78" y1="0" y2="1">
+      <stop stop-color="#304e9f"/><stop offset=".53" stop-color="#1b3268"/><stop offset="1" stop-color="#0f1b39"/>
+    </linearGradient>
+    <linearGradient id="gem" x1=".16" x2=".7" y1="0" y2="1">
+      <stop stop-color="#b2ffec"/><stop offset=".45" stop-color="#75f1cf"/><stop offset="1" stop-color="#27ceb4"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#789dff"/><stop offset="1" stop-color="#172a58"/>
+    </linearGradient>
+    <path id="shield" d="M128 33 210 62 205 124Q201 183 128 219Q55 183 51 124L46 62Z"/>
+  </defs>
+  <rect x="8" y="11" width="240" height="239" rx="57" fill="#091630"/>
+  <rect x="8" y="6" width="240" height="237" rx="57" fill="url(#edge)"/>
+  <rect x="11" y="9" width="234" height="232" rx="54" fill="url(#base)"/>
+  <use href="#shield" transform="translate(0 6)" fill="#0b7080"/>
+  <use href="#shield" fill="url(#gem)"/>
+  <path d="M128 33 210 62 128 54 46 62Z" fill="#f0fffe" opacity=".26"/>
+  <path d="M76 119H100L119 153 145 88 163 119H181" stroke="#132952" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+</svg>

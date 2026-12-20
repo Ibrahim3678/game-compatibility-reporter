@@ -1,0 +1,31 @@
+pkgname=game-compatibility-reporter
+pkgver=0.1.2
+pkgrel=1
+license=('MIT')
+pkgdesc='Prepare privacy-conscious troubleshooting reports for Linux games'
+arch=('x86_64')
+depends=('gtk3' 'glib2' 'glibc' 'libgcc' 'gdk-pixbuf2' 'cairo' 'pango' 'at-spi2-core' 'hicolor-icon-theme')
+optdepends=('pciutils: PCI graphics and kernel driver checks' 'adwaita-icon-theme: symbolic interface icons')
+options=('!strip' '!debug')
+source=("reporter-$pkgver.tar.gz")
+sha256sums=('@CHECKSUM@')
+
+package() {
+  install -Dm755 "bin/$pkgname" "$pkgdir/usr/bin/$pkgname"
+  install -Dm644 "packaging/$pkgname.desktop" "$pkgdir/usr/share/applications/$pkgname.desktop"
+  install -Dm644 "packaging/$pkgname.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/$pkgname.svg"
+  local file size
+  for file in packaging/icons/*.png; do
+    size=${file##*/}
+    size=${size%.png}
+    install -Dm644 "$file" "$pkgdir/usr/share/icons/hicolor/${size}x${size}/apps/$pkgname.png"
+  done
+  for file in LICENSE THIRD_PARTY_NOTICES.txt; do
+    install -Dm644 "$file" "$pkgdir/usr/share/licenses/$pkgname/$file"
+  done
+  for file in INSTALL.md USAGE.md BUILDING.md; do
+    install -Dm644 "$file" "$pkgdir/usr/share/doc/$pkgname/$file"
+  done
+  install -Dm644 README.md "$pkgdir/usr/share/doc/$pkgname/README.md"
+  install -Dm644 docs/overview.png "$pkgdir/usr/share/doc/$pkgname/docs/overview.png"
+}

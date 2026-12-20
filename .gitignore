@@ -1,0 +1,9 @@
+/target/
+/dist/
+/bin/
+*.run
+*.deb
+*.rpm
+*.pkg.tar.zst
+*.log
+.env
